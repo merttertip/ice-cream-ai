@@ -1,4 +1,4 @@
-# The Artisanal Scoop
+# 🍦 The Artisanal Scoop
 
 > Bu proje, yapay zeka desteğiyle geliştirilmiş bir React + Redux dondurma mağazası uygulamasıdır.
 
@@ -8,7 +8,7 @@ Proje; ürün listeleme, API'den veri çekme, servis tipi seçerek sepete ekleme
 
 ![](Screen.gif)
 
-## Özellikler
+## ✨ Özellikler
 
 - Vite + React tabanlı modern frontend
 - Tailwind CSS v4 ile özel tasarım sistemi
@@ -20,7 +20,7 @@ Proje; ürün listeleme, API'den veri çekme, servis tipi seçerek sepete ekleme
 - Loading, error ve empty state yönetimi
 - Jest + React Testing Library ile unit testler
 
-## Teknolojiler
+## 🧰 Teknolojiler
 
 - React 19
 - Vite 8
@@ -32,7 +32,7 @@ Proje; ürün listeleme, API'den veri çekme, servis tipi seçerek sepete ekleme
 - React Testing Library
 - ESLint
 
-## Testler
+## ✅ Testler
 
 Projede kritik davranışlar için unit testler yazılmıştır:
 
@@ -41,7 +41,7 @@ Projede kritik davranışlar için unit testler yazılmıştır:
 - `Products`
 - `TopNavBar / BasketDrawer`
 
-## Proje Yapısı
+## 📁 Proje Yapısı
 
 ```txt
 src/
@@ -65,7 +65,7 @@ src/
     formatters.js
 ```
 
-## English Summary
+## 🌍 English Summary
 
 The Artisanal Scoop is an AI-assisted React and Redux ice cream shop project. It includes a Tailwind CSS interface, json-server mock API, product listing, serve type selection, Redux Toolkit basket management, a basket drawer, and Jest + React Testing Library unit tests.
 
